@@ -1,0 +1,1 @@
+# The End Is Nigh: Funniest Doomsday Prediction — Entry for make.fun bounty https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b — $2, ends Mon 7 Dec 2026 2:00 PM UTC. See entry.txt.
